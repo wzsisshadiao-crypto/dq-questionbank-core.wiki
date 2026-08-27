@@ -1,22 +1,21 @@
-﻿## DQ QuestionBank Core
+## DQ QuestionBank Core
 
-- [Home](Home)
-- [Getting Started](Getting-Started)
-- [Installation](Installation)
+- [Home](Home.md)
+- [Getting Started](Getting-Started.md)
+- [Installation](Installation.md)
+
+## Understand
+
+- [Architecture](Architecture.md)
+- [Mechanisms](Mechanisms.md)
 
 ## Reference
 
-- [Schema Reference](Schema-Reference)
-- [Format Guide](Format-Guide)
-- [CLI Commands](CLI-Commands)
+- [Schema Reference](Schema-Reference.md)
+- [Format Guide](Format-Guide.md)
+- [CLI Commands](CLI-Commands.md)
 
 ## Development
 
-- [Plugin Development](Plugin-Development)
-- [FAQ](FAQ)
-
-## Links
-
-- [GitHub Repository](https://github.com/wzsisshadiao-crypto/dq-questionbank-core)
-- [Releases](https://github.com/wzsisshadiao-crypto/dq-questionbank-core/releases)
-- [Issues](https://github.com/wzsisshadiao-crypto/dq-questionbank-core/issues)
+- [Plugin Development](Plugin-Development.md)
+- [FAQ](FAQ.md)

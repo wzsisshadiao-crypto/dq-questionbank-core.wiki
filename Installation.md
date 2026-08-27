@@ -1,53 +1,36 @@
-﻿# Installation
+# Installation
 
-## Requirements
+DQ QuestionBank Core supports Python 3.10, 3.11, and 3.12. The core
+library and the visual workspace are stdlib-only; the `docx` extra adds
+DOCX import/export, and `dev` adds the test/lint/build tooling.
 
-- Python 3.10, 3.11, or 3.12
-- pip 23.0+
+## From PyPI (library + CLI + visual launcher)
 
-## From source (recommended)
+```bash
+python -m pip install dq-questionbank-core
+dq --version
+dq-local            # visual workspace on http://127.0.0.1:8766
+```
+
+## From source (no install needed)
 
 ```bash
 git clone https://github.com/wzsisshadiao-crypto/dq-questionbank-core
 cd dq-questionbank-core
-pip install -e ".[docx]"
+# Windows: double-click start.bat    macOS/Linux: sh start.sh
+python run.py        # same thing from a terminal
 ```
 
-### Optional dependencies
+The launcher path needs no pip install at all - the visual workspace runs
+straight from the checkout.
 
-| Extra | Installs | Purpose |
-|---|---|---|
-| `docx` | `python-docx>=1.1` | DOCX import and export |
-| `dev` | `pytest`, `ruff`, `build`, `jsonschema` | Running tests and linting |
+## For development
 
 ```bash
-# Full development install
-pip install -e ".[docx,dev]"
+python -m pip install -e ".[docx,dev]"
+python -m unittest discover -s tests
+python -m ruff check src tests scripts run.py
 ```
 
-## Verify
-
-```bash
-dq --version
-# dq-questionbank-core 0.2.1
-
-dq formats
-# Import formats: docx, json, latex, markdown
-# Export formats: docx, json, latex, markdown
-```
-
-## From PyPI (future)
-
-PyPI publication is planned. Track progress on GitHub Issues.
-
-## Platform notes
-
-- **Windows**: Python from python.org. Use `.venv\Scripts\activate`.
-- **macOS**: `brew install python@3.12` or python.org installer.
-- **Linux**: Use your distribution s Python 3.10+ package, or python.org.
-
-## Troubleshooting
-
-- `ModuleNotFoundError: No module named 'docx'` -- install with `pip install ".[docx]"`
-- `SchemaNotFoundError` -- reinstall from an official distribution
-- `dq: command not found` -- ensure your venv is activated, or use `python -m dq_questionbank.cli`
+See the repository [compatibility policy](../compatibility.md) for version
+guarantees and [Getting Started](Getting-Started.md) for the first session.

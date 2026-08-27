@@ -1,19 +1,35 @@
-﻿# Welcome to the DQ QuestionBank Core Wiki
+# Welcome to the DQ QuestionBank Core Wiki
 
-This wiki provides guides, examples, and reference documentation for DQ QuestionBank Core.
+DQ QuestionBank Core is a local-first, open-source foundation for
+structured educational questions: a database-neutral Python library, a CLI,
+and a visual workspace that runs entirely on your machine. Apache 2.0.
 
-## Quick links
+**New here?** [Getting Started](Getting-Started.md) takes you from zero to
+the visual workspace in three steps (double-click `start.bat`, or
+`pip install dq-questionbank-core` + `dq-local`).
 
-- [Getting Started](Getting-Started) -- Install, validate, and convert your first question set
-- [Installation](Installation) -- Detailed setup instructions
-- [Schema Reference](Schema-Reference) -- The v1.0 canonical question schema
-- [Format Guide](Format-Guide) -- JSON, Markdown, LaTeX, and DOCX import/export
-- [CLI Commands](CLI-Commands) -- Complete command-line reference
-- [Plugin Development](Plugin-Development) -- Build custom importers, exporters, and adapters
-- [FAQ](FAQ) -- Common questions and troubleshooting
+## Understand the system
 
-## About the project
+- [Architecture](Architecture.md) - the complete guide: layers, module map,
+  data flow, hard boundaries, extension points
+- [Mechanisms](Mechanisms.md) - how each engine works: schema versioning,
+  atomic storage, review-first intake, quality gates, the three LaTeX
+  engines, the Word publishing envelope, PDF/coding-agent gates,
+  determinism, security
 
-DQ QuestionBank Core is a database-neutral Python library, CLI, and local browser playground for importing, validating, converting, and exchanging educational questions. Licensed under Apache 2.0.
+## Reference
 
-GitHub: https://github.com/wzsisshadiao-crypto/dq-questionbank-core
+- [Getting Started](Getting-Started.md)
+- [Installation](Installation.md)
+- [Schema Reference](Schema-Reference.md)
+- [Format Guide](Format-Guide.md)
+- [CLI Commands](CLI-Commands.md)
+- [Plugin Development](Plugin-Development.md)
+- [FAQ](FAQ.md)
+
+## About this Wiki
+
+The repository directory `docs/wiki/` is the only editable source for these
+pages; the live Wiki is a deterministic export. Use
+`python scripts/wiki_sync.py check`, `export`, or `sync` rather than
+editing the rendered target directly.
